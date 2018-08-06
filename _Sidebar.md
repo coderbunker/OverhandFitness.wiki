@@ -1,1 +1,1 @@
-[[Home|OverhandFitness/wiki]]
+[[Home|Home]]
